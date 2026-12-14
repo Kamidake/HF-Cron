@@ -1,4 +1,4 @@
-name: Ping Hugging Face Spac
+name: Ping Hugging Face Space
 
 on:
   schedule:
