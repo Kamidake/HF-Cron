@@ -2,8 +2,8 @@ name: Ping Hugging Face Space
 
 on:
   schedule:
-    # Runs every 15 minutes
-    - cron: '*/15 * * * *'
+    # Runs every 12 hours
+    - cron: '0 */12 * * *'
   workflow_dispatch: # Allows manual trigger from the Actions tab
 
 jobs:
